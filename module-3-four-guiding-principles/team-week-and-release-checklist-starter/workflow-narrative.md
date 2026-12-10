@@ -86,8 +86,9 @@ All six tests pass. Marcus commits the code and the tests. He does not confirm a
 ### Step 5. Tuesday 6:10 pm. Marcus asks for the pull request description
 
 Marcus asks the assistant to write the pull request description. It returns one with a section
-headed "Decision needed", asking the reviewer to confirm the 24-hour reading. Marcus opens the pull
-request with the description as written and asks Dana for a review.
+headed "Decision needed", asking the reviewer to confirm the 24-hour reading. The description also
+notes that the change includes no database migration. Marcus opens the pull request with the
+description as written and asks Dana for a review.
 
 ### Step 6. Tuesday 6:40 pm. Dana reviews
 

@@ -172,7 +172,7 @@ Shared by both sketches:
 
 | Field | Your entry |
 |---|---|
-| Decision | The six-part sketch: separate patient and staff web apps, a booking service, an audit log, the practice-management system as the record, the existing reminder messages. |
+| Decision | The six-part sketch: separate patient and staff web apps, a booking service, a booking database that holds the rules and the audit log, the practice-management system as the record, the existing reminder messages. |
 | Alternative considered | The four-part sketch: one web app with role-based screens, the rules and audit log inside the booking service's database. |
 | Why it lost | Rule 4 says the reason for visit is visible only to clinic staff. The alternative puts patient and staff screens in one app and says itself the check "must be tested on every screen and every data call". Separate apps make the rule part of the design, not of the testing. Two fewer parts does not pay for that at 400 patients a week; a clinic with no IT staff (assumption 8) might reasonably choose the other way. |
 | Assumptions both share that the clinic must confirm | (1) The interface is fast enough for live booking and can reject two bookings for one slot. (2) It has a place for the reason for visit and a late mark. (3) Slot length comes from it. (4) Patients can be identified by name, date of birth, and phone number. (5) Staff and administrators have accounts with roles. (6) Online booking pauses when the practice-management system is down. (7) Audit log retention is not set. (8) Someone can run and patch a web service. |

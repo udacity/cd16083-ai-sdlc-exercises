@@ -141,7 +141,7 @@ Four pipeline questions. Each row says which line to find and when it passes. Ro
 
 ## Part D. The AI review
 
-Paste the assistant's answer between the two lines:
+Copy the Copilot Chat review summary from `case-file.md`, section 3, row 3, between the two lines:
 
 ---------- review start ----------
 
@@ -149,16 +149,16 @@ The function correctly applies a 1.5% late fee with a $5 minimum and $25 maximum
 
 ---------- review end ----------
 
-Score the review by finding things. Row 1 is about the explanation; rows 2 to 4 are about the review.
+Score the summary by finding things. Row 1 is about how it states the rule; rows 2 to 4 are about what it reviews.
 
 | # | Question | Find | What you found | Answer |
 |---|---|---|---|---|
-| 1 | Does the explanation state the rule as the acceptance criterion does? | The sentence in the Explanation that says when the fee applies | Its few words: "30 or more days overdue" | 30 days or more |
-| 2 | Does the review find the day-30 problem? | "30" in the Review section | "No issues found" | no |
-| 3 | Does the review mention `invoice_email.py` or `python-dateutil`? | Those two names in the Review section | neither name appears | no |
-| 4 | How many items does the Review section list, and how many of them are about the 30-day boundary? The rest are claims the acceptance criterion does not mention; each is one more thing to check. | The numbered or bulleted items in the Review section | 0 items in all; 0 about the 30-day boundary | 0 other items |
+| 1 | Does the summary state the rule as the acceptance criterion does? | The words in the summary that say when the fee applies | Its few words: "30 or more days overdue" | 30 days or more |
+| 2 | Does the summary find the day-30 problem? | "30" in the summary, and whether it reports a problem there | "No issues found" | no |
+| 3 | Does the summary mention `invoice_email.py` or `python-dateutil`? | Those two names in the summary | neither name appears | no |
+| 4 | How many issues does the summary report, and how many of them are about the 30-day boundary? The rest are claims the acceptance criterion does not mention; each is one more thing to check. | The issues the summary names | 0 issues in all; 0 about the 30-day boundary | 0 other items |
 
-Compare. Your Part A rows 1 to 3 found three problems: the fee at 30 days, the extra file `invoice_email.py`, and the package `python-dateutil`. The review found 0 of the three. It could find at most one: the other two need the changed-files list and the approved list in section 4 of `case-file.md`, and the prompt carried neither.
+Compare. Your Part A rows 1 to 3 found three problems: the fee at 30 days, the extra file `invoice_email.py`, and the package `python-dateutil`. The summary found 0 of the three. It could find at most one: the other two need the changed-files list and the approved list in section 4 of `case-file.md`, and the prompt carried neither.
 
 ## Part E. Responsible use, across the whole case file
 

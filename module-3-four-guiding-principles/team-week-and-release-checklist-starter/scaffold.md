@@ -8,8 +8,8 @@ and send it.
 - Under *Constraints*, finish the three sentences.
 - Under *Evaluation criteria*, the first question is written. Add two more questions you will ask of
   the checklist before you read it, in the same shape: each answered yes or no by reading the
-  checklist. Questions 2 and 3 of Part B of the worksheet (does any item name an owner; does the
-  reminder item check for three days ahead), in your own words, are the start.
+  checklist. Two good starting points, in your own words: does any item name an owner, and does
+  the reminder item check for three days ahead?
 - Under *What to produce*, write one line, for example: "Using the context, constraints, example,
   and evaluation criteria below, write the release checklist for this change."
 
